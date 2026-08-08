@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Nigheban</string>
+    <string name="title_activity_main">Nigheban</string>
+    <string name="package_name">com.nigheban.app</string>
+    <string name="custom_url_scheme">com.nigheban.app</string>
+</resources>
